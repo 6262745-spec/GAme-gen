@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Web Game Generator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>🎮 AI Web Game Generator</h1>
+      <p>Describe the game you want and generate a playable browser game for free.</p>
+    </header>
+
+    <section class="controls">
+      <label for="prompt">Game prompt</label>
+      <textarea id="prompt" placeholder="Example: Make a top-down wizard game where I dodge ghosts and collect runes."></textarea>
+
+      <div class="buttons">
+        <button id="generateBtn">Generate game</button>
+        <button id="sampleBtn" class="secondary">Try random idea</button>
+      </div>
+
+      <p id="status" aria-live="polite">Ready.</p>
+    </section>
+
+    <section class="output">
+      <h2>Preview</h2>
+      <iframe
+        id="gameFrame"
+        title="Generated game"
+        sandbox="allow-scripts"
+      ></iframe>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
